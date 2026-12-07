@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Attic — a tiny point-and-click tale</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="800"></canvas>
+
+  <div id="tooltip" class="hidden"></div>
+
+  <div id="dialogue" class="hidden">
+    <div id="speaker">Wren</div>
+    <div id="line"></div>
+    <div id="continue">click to continue &#9656;</div>
+  </div>
+
+  <div id="inventory">
+    <div id="inv-label">Satchel</div>
+    <div id="inv-slots"></div>
+    <div id="inv-hint">click an object, then click where to use it &middot; keys 1&ndash;4 select &middot; H hint &middot; M sound</div>
+  </div>
+
+  <div id="title-screen">
+    <div class="title-inner">
+      <div class="title-kicker">a tiny point-and-click tale</div>
+      <h1>The Clockmaker&rsquo;s Attic</h1>
+      <p class="title-story">Two minutes to midnight. The great clock has stopped,<br>
+      and if it does not chime, the town sleeps forever.</p>
+      <button id="begin-btn">Begin the night</button>
+      <p class="title-controls">Mouse to explore &middot; click glowing things &middot; use objects from your satchel</p>
+    </div>
+  </div>
+
+  <div id="ending" class="hidden">
+    <div class="ending-inner">
+      <div class="ending-kicker">the clock chimes midnight</div>
+      <h2>The End</h2>
+      <p class="ending-letter">&ldquo;My dear Wren &mdash; if you are reading this, you wound the clock.<br>
+      You are the keeper now.&rdquo;<br><span>&mdash; Father</span></p>
+      <p class="ending-note">Wren kept the light. The town woke up.</p>
+      <button id="again-btn">Play again</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
